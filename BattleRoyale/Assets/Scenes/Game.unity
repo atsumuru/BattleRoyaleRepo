@@ -858,7 +858,7 @@ MonoBehaviour:
   - {fileID: 200231811}
   - {fileID: 389343247}
   alivePlayers: 0
-  postGameTime: 3
+  postGameTime: 5
   roundDuration: 90
   scoreboardDisplayTime: 5
 --- !u!4 &147931343
@@ -1382,6 +1382,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 885f0cd013d207b45a77197f74ba80db, type: 3}
       propertyPath: m_Name
       value: ForceField
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 885f0cd013d207b45a77197f74ba80db, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6317578925029434746, guid: 885f0cd013d207b45a77197f74ba80db, type: 3}
       propertyPath: m_CastShadows

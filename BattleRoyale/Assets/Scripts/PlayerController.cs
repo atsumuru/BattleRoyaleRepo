@@ -6,7 +6,7 @@ using System.Collections;
 public class PlayerController : MonoBehaviourPun
 {
     [Header("Stats")]
-    public float moveSpeed;
+    public float moveSpeed = 5;
     public float jumpForce;
 
     [Header("Components")]
